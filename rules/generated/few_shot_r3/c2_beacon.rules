@@ -1,0 +1,1 @@
+alert http any any -> any any (msg:"LLM HTTP C2 Beaconing EvilBot"; flow:established,to_server; http.user_agent; content:"EvilBot/1.0"; http.uri; content:"/beacon?id="; sid:9100004; rev:1;)

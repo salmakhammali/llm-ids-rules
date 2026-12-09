@@ -1,0 +1,5 @@
+run,attack_type,rules_file,valid,tp,fn,fp,tn,tpr,fpr,precision,alerts_on_benign
+few_shot_r2,c2_beacon,c2_beacon.rules,True,1,0,0,3,1.0,0.0,1.0,0
+few_shot_r2,port_scan,port_scan.rules,True,2,0,0,3,1.0,0.0,1.0,0
+few_shot_r2,sql_injection,sql_injection.rules,True,2,1,1,2,0.667,0.333,0.667,1
+few_shot_r2,ssh_bruteforce,ssh_bruteforce.rules,True,1,0,0,3,1.0,0.0,1.0,0

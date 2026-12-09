@@ -1,0 +1,1 @@
+alert http any any -> any 8000 (msg:"LLM C2 Beaconing EvilBot/1.0 detected"; flow:established,to_server; http.method; content:"GET"; http.uri; content:"/beacon?id="; http.user_agent; content:"EvilBot/1.0"; sid:9100004; rev:1;)

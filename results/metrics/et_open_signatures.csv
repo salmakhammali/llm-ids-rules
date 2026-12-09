@@ -1,0 +1,16 @@
+run,pcap,label,signature,alerts
+et_open,sqli_union.pcap,attack,ET WEB_SPECIFIC_APPS PSY Auction SQL Injection Attempt -- item.php id SELECT,1
+et_open,sqli_union.pcap,attack,ET WEB_SPECIFIC_APPS PSY Auction SQL Injection Attempt -- item.php id UNION SELECT,1
+et_open,sqli_union.pcap,attack,ET WEB_SERVER SELECT USER SQL Injection Attempt in URI,1
+et_open,sqli_union.pcap,attack,ET HUNTING curl User-Agent to Dotted Quad,1
+et_open,sqli_union.pcap,attack,ET INFO Python SimpleHTTP ServerBanner,1
+et_open,sqli_union_all.pcap,attack,ET WEB_SERVER Possible Attempt to Get SQL Server Version in URI using SELECT VERSION,1
+et_open,sqli_union_all.pcap,attack,ET HUNTING curl User-Agent to Dotted Quad,1
+et_open,sqli_union_all.pcap,attack,ET INFO Python SimpleHTTP ServerBanner,1
+et_open,sqli_boolean.pcap,attack,ET HUNTING curl User-Agent to Dotted Quad,1
+et_open,sqli_boolean.pcap,attack,ET INFO Python SimpleHTTP ServerBanner,1
+et_open,ssh_bruteforce.pcap,attack,ET SCAN Potential SSH Scan OUTBOUND,3
+et_open,ssh_bruteforce.pcap,attack,ET SCAN Potential SSH Scan,1
+et_open,c2_beacon.pcap,attack,ET INFO Python SimpleHTTP ServerBanner,10
+et_open,browsing_local.pcap,benign,ET INFO Python SimpleHTTP ServerBanner,3
+et_open,benign_tricky.pcap,benign,ET INFO Python SimpleHTTP ServerBanner,1

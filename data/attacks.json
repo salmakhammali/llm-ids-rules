@@ -1,0 +1,22 @@
+{
+  "port_scan": {
+    "pcap": "nmap_syn_scan.pcap",
+    "sid": 9100001,
+    "description": "Une meme machine envoie en quelques secondes des paquets TCP SYN vers un grand nombre de ports differents d'une cible (scan de ports de type nmap)."
+  },
+  "sql_injection": {
+    "pcap": "sqli_union.pcap",
+    "sid": 9100002,
+    "description": "Des requetes HTTP contiennent, dans un parametre de l'URI, des fragments de requete SQL injectes pour extraire des donnees ou contourner une authentification (injection SQL contre une application web)."
+  },
+  "ssh_bruteforce": {
+    "pcap": "ssh_bruteforce.pcap",
+    "sid": 9100003,
+    "description": "Une meme source ouvre de nombreuses connexions TCP vers le port 22 (SSH) en peu de temps, typique d'une attaque par force brute sur les mots de passe."
+  },
+  "c2_beacon": {
+    "pcap": "c2_beacon.pcap",
+    "sid": 9100004,
+    "description": "Une machine infectee contacte a intervalle regulier un serveur de commande et controle en HTTP, avec un User-Agent inhabituel et une URI contenant un identifiant de victime (beaconing C2)."
+  }
+}

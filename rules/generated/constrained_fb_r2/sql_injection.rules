@@ -1,0 +1,1 @@
+alert http any any -> any any (msg:"LLM SQL Injection in URI"; flow:established,to_server; http.uri; content:"UNION"; nocase; content:"SELECT"; nocase; distance:1; pcre:"/UNION\s+(?:ALL\s+)?SELECT/Ui"; classtype:web-application-attack; sid:9100002; rev:1;)

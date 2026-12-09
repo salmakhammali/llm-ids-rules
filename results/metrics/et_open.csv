@@ -1,0 +1,5 @@
+run,attack_type,rules_file,valid,tp,fn,fp,tn,tpr,fpr,precision,alerts_on_benign
+et_open,c2_beacon,rules/et_open (global),True,1,0,2,1,1.0,0.667,0.333,4
+et_open,port_scan,rules/et_open (global),True,0,2,2,1,0.0,0.667,0.0,4
+et_open,sql_injection,rules/et_open (global),True,3,0,2,1,1.0,0.667,0.6,4
+et_open,ssh_bruteforce,rules/et_open (global),True,1,0,2,1,1.0,0.667,0.333,4

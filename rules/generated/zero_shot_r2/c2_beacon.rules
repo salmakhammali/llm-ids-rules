@@ -1,0 +1,1 @@
+alert http $HOME_NET any -> any 8000 (msg:"LLM C2 EvilBot/1.0 Beaconing URI Pattern"; http.method; content:"GET"; http.uri; content:"/beacon?id="; http.user_agent; content:"EvilBot/1.0"; classtype:trojan-activity; sid:9100004; rev:1;)

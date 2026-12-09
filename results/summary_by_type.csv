@@ -1,0 +1,5 @@
+attack_type,manual,et_open,zero_shot,few_shot,constrained,constrained_fb
+c2_beacon,1.0,1.0,1.0,1.0,1.0,1.0
+port_scan,1.0,0.0,1.0,1.0,1.0,1.0
+sql_injection,0.667,1.0,0.5556666666666666,0.5556666666666666,0.5556666666666666,0.6670000000000001
+ssh_bruteforce,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333

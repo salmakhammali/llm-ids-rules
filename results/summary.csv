@@ -1,0 +1,7 @@
+family,runs,tpr_moyen,fpr_moyen,precision_moyenne,regles_evaluees,validite_1er_essai,validite_finale,corrections_moyennes
+manual,1,0.917,0.083,0.917,4,,,
+et_open,1,0.75,0.667,0.316,4,,,
+zero_shot,3,0.889,0.056,0.944,12,1.0,1.0,0.0
+few_shot,3,0.889,0.056,0.944,12,1.0,1.0,0.0
+constrained,3,0.722,0.056,0.933,12,1.0,1.0,0.0
+constrained_fb,3,0.75,0.056,0.933,12,1.0,1.0,0.0

@@ -1,0 +1,1 @@
+alert tcp any any -> any any (msg:"LLM TCP Port Scan"; flow:to_server; flags:S; detection_filter:track by_src, count 30, seconds 60; classtype:attempted-recon; sid:9100001; rev:1;)

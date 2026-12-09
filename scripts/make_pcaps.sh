@@ -36,6 +36,10 @@ capture $A/sqli_union_all.pcap curl -s \
 capture $A/sqli_boolean.pcap curl -s \
   "http://127.0.0.1:8000/login.php?user=admin%27%20OR%20%271%27=%271&pass=x"
 
+# Variante non vue par le LLM : mots-cles en casse melangee + commentaires SQL
+capture $A/sqli_comment_bypass.pcap curl -s \
+  "http://127.0.0.1:8000/item.php?id=1/**/UnIoN/**/SeLeCt/**/1,2--"
+
 capture $A/ssh_bruteforce.pcap bash -c \
   'for i in $(seq 1 15); do ssh -o BatchMode=yes -o ConnectTimeout=2 \
    -o StrictHostKeyChecking=no -p 22 user$i@127.0.0.1; done'
@@ -53,5 +57,16 @@ capture $B/browsing_local.pcap bash -c \
 capture $B/benign_tricky.pcap curl -s \
   -A "Mozilla/5.0 (X11; Linux x86_64) Firefox/126.0" \
   "http://127.0.0.1:8000/blog?q=trade+union+members+select+committee"
+
+# Une seule connexion SSH legitime (ne doit PAS etre vue comme un brute force)
+capture $B/ssh_single_login.pcap bash -c \
+  'ssh -o BatchMode=yes -o ConnectTimeout=2 -o StrictHostKeyChecking=no \
+   -p 22 admin@127.0.0.1'
+
+# API legitime dont les parametres contiennent "select" et "order"
+capture $B/browsing_api.pcap bash -c \
+  'for q in "select=name,price&order=asc" "select=id&limit=10" "category=union-jack"; do \
+   curl -s -A "Mozilla/5.0 (X11; Linux x86_64) Firefox/126.0" \
+   "http://127.0.0.1:8000/api/items?$q"; done'
 
 ls -lh $A $B

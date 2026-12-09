@@ -1,0 +1,1 @@
+alert tcp $EXTERNAL_NET any -> $HOME_NET 22 (msg:"LLM SSH brute force attempt"; flags:S; flow:to_server; detection_filter:track by_src, count 10, seconds 60; sid:9100003; rev:1;)

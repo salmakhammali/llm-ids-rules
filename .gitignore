@@ -10,3 +10,6 @@ __pycache__/
 *.pcapng
 # Fichiers temporaires de Suricata
 results/tmp/
+
+# Regles ET Open (telechargees, volumineuses)
+rules/et_open/*.rules

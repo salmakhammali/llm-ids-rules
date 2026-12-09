@@ -1,0 +1,1 @@
+alert tcp any any -> any 22 (msg:"LLM SSH brute force"; flow:to_server; flags:S; detection_filter:track by_src, count 15, seconds 60; classtype:attempted-admin; sid:9100003; rev:1;)
